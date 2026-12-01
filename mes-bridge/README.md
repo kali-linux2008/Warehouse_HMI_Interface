@@ -18,7 +18,7 @@ MES-systeem      ──HTTPS + API-sleutel──▶ ┘
 | `static/` | de operator-/plannerapp (HTML/CSS/JS) |
 | `customer/` | aparte klantportal met zelfregistratie, catalogus, winkelwagen en ordertracking |
 | `plc_sim.py` | PLC-simulator voor testen zonder PLC |
-| `test_server.py` | test van de hele keten inclusief beveiliging (32 controles) |
+| `test_server.py` | test van de hele keten inclusief beveiliging (37 controles) |
 
 ## Starten
 
